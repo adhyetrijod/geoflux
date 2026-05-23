@@ -3,4 +3,6 @@ plotly
 pandas
 numpy
 yfinance
-requests
+prophet
+PyYAML
+bcrypt
