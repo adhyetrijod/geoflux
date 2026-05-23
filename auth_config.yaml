@@ -1,0 +1,16 @@
+cookie:
+  expiry_days: 30
+  key: supplylens_auth_key_2026
+  name: supplylens_cookie
+credentials:
+  usernames:
+    admin:
+      email: admin@supplylens.io
+      name: Admin User
+      password: $2b$12$tOpR.mJuPuGSbAGFvAi9aOtpFAzaGh/sMDX.C6ycmjpbGlKvnrXeK
+    analyst:
+      email: analyst@supplylens.io
+      name: Supply Chain Analyst
+      password: $2b$12$tOpR.mJuPuGSbAGFvAi9aOtpFAzaGh/sMDX.C6ycmjpbGlKvnrXeK
+preauthorized:
+  emails: []
